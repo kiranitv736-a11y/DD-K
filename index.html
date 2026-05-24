@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дарья Костенич — Модель</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #fff;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background-color: #fff;
+        }
+        .logo img {
+            height: 40px; 
+        }
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+        .nav-links a {
+            margin-right: 15px;
+            text-transform: uppercase;
+            color: #555;
+        }
+        .phone {
+            font-weight: bold;
+        }
+
+        
+        .hero {
+            position: relative;
+            background: url('file:///D:/Darya model/img/12.jpg') center/cover no-repeat; /* Замените hero-bg.jpg на ваше фоновое фото с пейзажем */
+            background-color: #2b3a1a; /* Резервный цвет */
+            min-height: 550px;
+            display: flex;
+            align-items: center;
+            padding: 40px;
+    
+        }
+        .hero-content {
+            max-width: 800px;
+            color: #fff;
+            margin-left: 40px;
+        }
+        .hero h1 {
+            font-size: 38px;
+            font-weight: 400;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        .hero blockquote {
+            font-size: 22px;
+            font-style: italic;
+            font-weight: 300;
+            border-left: none;
+            margin-bottom: 30px;
+            line-height: 1.4;
+        }
+
+     
+        .intro-section {
+            background-color: #593e35; 
+            color: #fff;
+            padding: 80px 40px;
+            text-align: left;
+        }
+        .intro-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .intro-section h2 {
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+        .intro-section p {
+            font-size: 16px;
+            line-height: 1.7;
+            font-weight: 300;
+            color: #f5f5f5;
+        }
+
+    
+        .gallery-section {
+            background-color: #f9f9f9;
+            padding: 60px 40px;
+        }
+        .gallery-container {
+            max-width: 1100px;
+margin: 0 auto;
+        }
+        .gallery-section h2 {
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            font-weight: 400;
+            color: #333;
+        }
+        .grid-main-img {
+            margin-bottom: 20px;
+        }
+        .grid-main-img img {
+            width: 100%;
+            object-fit: cover;
+            max-height: 500px;
+        }
+        .grid-thumbs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .grid-thumbs img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+   
+        .details-section {
+            background-color: #fff;
+            padding: 80px 40px;
+        }
+        .details-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .details-section h2 {
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            font-weight: 400;
+        }
+        .params {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 40px;
+            letter-spacing: 0.5px;
+        }
+        .details-content {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+        }
+        .details-text {
+            flex: 1;
+            font-size: 15px;
+            color: #444;
+            line-height: 1.8;
+        }
+        .details-image {
+            flex: 0 0 350px;
+        }
+        .details-image img {
+            width: 100%;
+            object-fit: cover;
+        }
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px;
+            background-color: #fff;
+            border-top: 1px solid #eee;
+        }
+        .footer .logo img {
+            height: 40px;
+        }
+        .footer .phone {
+            font-size: 14px;
+            color: #333;
+        }
+
+        @media (max-width: 768px) {
+            .header, .footer {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            .nav-right {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .hero {
+                padding: 20px;
+                min-height: 400px;
+            }
+            .hero-content {
+                margin-left: 0;
+            }
+            .hero h1 {
+                font-size: 28px;
+            }
+            .hero blockquote {
+                font-size: 18px;
+            }
+            .grid-thumbs {
+                grid-template-columns: 1fr;
+            }
+            .details-content {
+                flex-direction: column;
+            }
+            .details-image {
+                flex: none;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="D:\Darya model\img\a.jpg" alt="Логотип">
+        </div>
+        <div class="nav-right">
+            <nav class="nav-links">
+                <a href="D:\Darya model\site\index.html">Главная</a>
+                <a href="D:\Darya model\site\d.html">Показы</a>
+                <a href="D:\Darya model\site\r.html">Контакты</a>
+            </nav>
+            <span class="phone">+ 49 30 94 790 098 BERLIN <br>+ 49 30 49 871 240 MUNICH</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Дарья Костенич</h1>
+            <blockquote>
+                «Не преследуйте деньги, даже если Вы хотите быть банкиром. Преследуйте страсть. Преследуйте мечту».
+            </blockquote>
+        </div>
+    </section>
+
+    <section class="intro-section">
+        <div class="intro-container">
+            <h2>Откройте мир стиля со мной</h2>
+<p>
+                Вот уж в ком никогда не было дефицита в Беларуси, так это в красивых девушках! 
+                Наша страна исправно поставляет новых моделей на мировые подиумы. При этом – 
+                вот что удивительно – нередко они никак и не светятся в родной стране. Не 
+                участвуют в «Мисс Беларусь», к примеру. И не потому, что гордость претит, а потому, 
+                что мировые агентства находят интересные необычные типажи еще с малых лет. В 
+                14-15 лет у девушек уже может быть контракт и работа за рубежом. В этой индустрии 
+                шутят, что в 25 модели уже уходят на пенсию. Хотя это не так, конечно.
+            </p>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="gallery-container">
+            <h2>Красота модели</h2>
+            
+            <div class="grid-main-img">
+                <img src="D:\Darya model\img\2.jpg" alt="Красота модели главная">
+            </div>
+            
+            <div class="grid-thumbs">
+              <img src="D:\Darya model\img\1.jpg" alt="Модель фото в платье">
+                <img src="D:\Darya model\img\13.jpg" alt="Модель крупный план">
+                <img src="D:\Darya model\img\3.jpg" alt="Модель на зеленом поле">
+            </div>
+        </div>
+    </section>
+
+    <section class="details-section">
+        <div class="details-container">
+            <h2>Немного подробнее</h2>
+            <div class="params">Родилась в 1997 году. Параметры: рост 180 см, грудь 81, талия 59, бедра 89.</div>
+            
+            <div class="details-content">
+                <div class="details-text">
+                    <p>
+                        Как нередко бывает с девушками, до 15 лет она была очень самокритична к себе и даже не мечтала о карьере модели. Однако белорусские фотографы настойчиво приглашали ее на профессиональную съемку, и в какой-то момент она согласилась. В Беларуси ее интересы представляло модельное агентство Сергея Нагорного. Однако вскоре ее стали приглашать на показы Alexandre de Paris, Armani, Blumarine, Balmain, Chanel, Elizabetta Franchi, Dolce & Gabbana. Уже будучи активно занята в модельном бизнесе, она закончила школу и поступила в университет на дистанционное обучение. Сейчас девушка живет в Нью-Йорке. Причем модельные агентства в буквальном смысле судятся за право представлять ее интересы.
+                    </p>
+                </div>
+                <div class="details-image">
+                    <img src="D:\Darya model\img\4.jpg" alt="Дарья Костенич портрет">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="logo">
+            <img src="D:\Darya model\img\a.jpg" alt="Логотип">
+        </div>
+        <div class="phone">+ 49 30 94 790 098 BERLIN <br>+ 49 30 49 871 240 MUNICH</div>
+    </footer>
+
+</body>
+</html>

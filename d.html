@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио - Мода</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- ОБЩИЕ СТИЛИ --- */
+        body {
+            font-family: 'Montserrat', sans-serif; /* Поменяли на Montserrat */
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Основной контейнер для контента (кроме шапки) */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+        
+        /* --- НОВАЯ СТИЛЬНАЯ ШАПКА (HEADER) --- */
+        .header {
+            width: 100%;
+            background-color: #ffffff;
+            border-bottom: 1px solid #f0f0f0;
+            position: sticky; /* Шапка остается наверху при скролле */
+            top: 0;
+            z-index: 1000;
+            box-sizing: border-box;
+        }
+
+       
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            height: 80px;
+            display: flex;
+            justify-content: space-between; 
+            align-items: center;
+        }
+
+        .logo img {
+            height: 50px; 
+            display: block;
+        }
+
+        /* Меню навигации строго по центру */
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #666666;
+            font-size: 0.9rem;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #000000;
+        }
+        .header-contacts {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+
+        .phone {
+             text-decoration: none;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+            white-space: nowrap;
+            font-weight: bold;
+        }
+
+        /* --- СТИЛИ СЕКЦИЙ И СЕТОК --- */
+        .section {
+            margin-top: 60px;
+            margin-bottom: 60px;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 400;
+            margin-bottom: 10px;
+            color: #111;
+            letter-spacing: 0.5px;
+        }
+
+        .section-subtitle {
+            font-size: 1rem;
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            justify-content: center;
+        }
+
+        .grid-1 {
+            display: flex;
+            justify-content: center;
+        }
+        
+        .image-wrapper {
+            overflow: hidden;
+            border-radius: 4px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+        }
+
+        .image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+transition: transform 0.4s ease;
+        }
+
+        .image-wrapper:hover img {
+            transform: scale(1.02);
+        }
+        
+        .single-img {
+            max-width: 550px;
+            width: 100%;
+        }
+
+        /* --- АДАПТИВНОСТЬ ПОД МОБИЛЬНЫЕ УСТРОЙСТВА --- */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                height: auto;
+                padding: 15px 20px;
+                gap: 15px;
+            }
+            .nav-links {
+                gap: 15px;
+            }
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="D:\Darya model\img\a.jpg" alt="Логотип">
+            </div>
+            
+            <nav class="nav-links">
+                <a href="D:\Darya model\site\index.html">ГЛАВНАЯ</a>
+                <a href="D:\Darya model\site\d.html">ПОКАЗЫ</a>
+                <a href="D:\Darya model\site\r.html">КОНТАКТЫ</a>
+            </nav>
+
+            <div class="header-contacts">
+                <span class="phone">+ 49 30 94 790 098 BERLIN <br>+ 49 30 49 871 240 MUNICH</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <section class="section">
+            <h2 class="section-title">Показы</h2>
+            <p class="section-subtitle">Открытие NY fashion week</p>
+            
+            <div class="grid-2">
+                <div class="image-wrapper">
+                    <img src="D:\Darya model\img\5.jpg" alt="Модель крупный план">
+                </div>
+                <div class="image-wrapper">
+                    <img src="D:\Darya model\img\6.jpg" alt="Модель в полный рост">
+                </div>
+            </div>
+        </section>
+
+        <hr style="border: 0; height: 1px; background: #eee; margin: 40px 0;">
+
+        <section class="section">
+            <h2 class="section-title">Неделя моды от Couture</h2>
+            <div style="margin-top: 30px;"></div>
+            
+            <div class="grid-1">
+                <div class="image-wrapper single-img">
+                    <img src="D:\Darya model\img\7.jpg" alt="Модель в полный рост">
+                </div>
+            </div>
+        </section>
+
+        <hr style="border: 0; height: 1px; background: #eee; margin: 40px 0;">
+
+        <section class="section">
+            <h2 class="section-title" style="font-size: 1.5rem; color: #555;">Журналы моды с Дарьей Костенич</h2>
+            <div style="margin-top: 30px;"></div>
+            
+            <div class="grid-2">
+                <div class="image-wrapper">
+                    <img src="D:\Darya model\img\9.jpg" alt="Модель крупный план">
+                </div>
+                <div class="image-wrapper">
+                    <img src="D:\Darya model\img\8.jpg" alt="Модель в полный рост">
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
